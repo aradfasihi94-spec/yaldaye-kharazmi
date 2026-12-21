@@ -77,8 +77,9 @@ input[type=file]{max-width:100%;padding:10px;background:#fff;border-radius:12px}
 <button class="navbtn active" onclick="showPage('home',this)">🏠 خانه</button>
 <button class="navbtn" onclick="showPage('stories',this)">📖 قصه‌ها</button>
 <button class="navbtn" onclick="showPage('games',this)">🎮 بازی‌ها</button>
-<button class="navbtn" onclick="showPage('photos',this)">📸 عکس‌های کلاس</button>
-<button class="navbtn" onclick="showPage('videos',this)">🎬 فیلم‌های یلدایی</button>
+<button class="navbtn" onclick="showPage('classmedia',this)">📸 عکس و فیلم‌های کلاس ما</button>
+<button class="navbtn" onclick="showPage('yaldavideos',this)">🎬 فیلم‌های یلدایی</button>
+<button class="navbtn" onclick="showPage('yaldaphotos',this)">🍉 عکس‌های یلدایی پدر پسری خوارزمی</button>
 <button class="navbtn" onclick="showPage('poems',this)">📝 شعر و حافظ</button>
 <button class="navbtn" onclick="showPage('about',this)">🌙 درباره یلدا</button>
 <button class="navbtn" onclick="showPage('fun',this)">🎁 دانستنی و سرگرمی</button>
@@ -90,7 +91,7 @@ input[type=file]{max-width:100%;padding:10px;background:#fff;border-radius:12px}
 <h2>به جشن یلدایی کلاس ما خوش آمدید! 🎉</h2>
 <p>اینجا دور هم جمع شده‌ایم تا بلندترین شب سال را با قصه‌های قشنگ، بازی‌های بامزه، شعرهای زیبا و خاطره‌های کلاس جشن بگیریم.</p>
 <div class="quick">
-<button onclick="showPage('stories')">📖 خواندن قصه‌ها</button><button onclick="showPage('games')">🎮 شروع بازی‌ها</button><button onclick="showPage('photos')">📸 دیدن عکس‌ها</button><button onclick="showPage('videos')">🎬 دیدن فیلم‌ها</button><button onclick="showPage('poems')">📝 شعرهای یلدایی</button><button onclick="showPage('about')">🌙 آشنایی با یلدا</button><button onclick="showPage('fun')">🎁 دانستنی و سرگرمی</button><button onclick="showPage('settings')">🎨 تغییر ظاهر سایت</button>
+<button onclick="showPage('stories')">📖 خواندن قصه‌ها</button><button onclick="showPage('games')">🎮 شروع بازی‌ها</button><button onclick="showPage('classmedia')">📸 عکس و فیلم‌های کلاس ما</button><button onclick="showPage('yaldavideos')">🎬 فیلم‌های یلدایی</button><button onclick="showPage('yaldaphotos')">🍉 عکس‌های یلدایی پدر پسری خوارزمی</button><button onclick="showPage('poems')">📝 شعرهای یلدایی</button><button onclick="showPage('about')">🌙 آشنایی با یلدا</button><button onclick="showPage('fun')">🎁 دانستنی و سرگرمی</button><button onclick="showPage('settings')">🎨 تغییر ظاهر سایت</button>
 </div>
 </div>
 <div class="panel"><h2 class="section-title">✨ یلدای ما یعنی...</h2><p style="line-height:2">کنار هم بودن، خندیدن، انار دانه کردن، هندوانه خوردن و ساختن خاطره‌هایی که تا مدت‌ها یادمان می‌مانند. امیدواریم به همه خوش بگذرد! ❤️</p></div>
@@ -140,20 +141,31 @@ input[type=file]{max-width:100%;padding:10px;background:#fff;border-radius:12px}
 <p class="small">راهنما: در رایانه از کلیدهای جهت‌دار و Space استفاده کن. در موبایل از دکمه‌های روی صفحه کمک بگیر. در پرواز پرنده، روی صفحه هم می‌توانی ضربه بزنی.</p>
 </div>
 </section>
-<section id="photos" class="page">
-<h2 class="section-title">📸 عکس‌های کلاس</h2>
+<section id="classmedia" class="page">
+<h2 class="section-title">📸 عکس و فیلم‌های کلاس ما</h2>
 <div class="panel">
-<p>خاطره‌های قشنگ جشن یلدای کلاس ما ❤️</p>
-<div class="media-grid" id="photoGrid"></div>
-<p class="small">برای اضافه‌کردن عکس، فایل را داخل پوشه‌ی <b>photos</b> کنار index.html بگذار و نام آن را به فهرست photos در انتهای کد اضافه کن. بازدیدکنندگان فقط عکس‌ها را می‌بینند.</p>
+<p>عکس‌ها و فیلم‌های خاطره‌انگیز کلاس خوارزمی ❤️</p>
+<h3>عکس‌های کلاس</h3>
+<div class="media-grid" id="classPhotoGrid"></div>
+<h3>فیلم‌های کلاس</h3>
+<div class="media-grid" id="classVideoGrid"></div>
+<p class="small">پوشه‌ی این بخش در گیت‌هاب: <b>Photos and videos from our class</b></p>
 </div>
 </section>
-<section id="videos" class="page">
-<h2 class="section-title">🎬 فیلم‌های یلدایی کلاس</h2>
+<section id="yaldavideos" class="page">
+<h2 class="section-title">🎬 فیلم‌های یلدایی</h2>
 <div class="panel">
-<p>لحظه‌های شیرین جشن را تماشا کنید! 🍉</p>
-<div class="media-grid" id="videoGrid"></div>
-<p class="small">برای اضافه‌کردن فیلم، فایل MP4 را داخل پوشه‌ی <b>videos</b> کنار index.html بگذار و نام آن را به فهرست videos در انتهای کد اضافه کن. بازدیدکنندگان فقط امکان تماشا دارند.</p>
+<p>لحظه‌های شیرین جشن یلدای کلاس ما! 🍉</p>
+<div class="media-grid" id="yaldaVideoGrid"></div>
+<p class="small">پوشه‌ی این بخش در گیت‌هاب: <b>Yalda-Themed Films</b></p>
+</div>
+</section>
+<section id="yaldaphotos" class="page">
+<h2 class="section-title">🍉 عکس‌های یلدایی پدر پسری خوارزمی</h2>
+<div class="panel">
+<p>خاطره‌های تصویری یلدایی پدر و پسرهای کلاس خوارزمی ❤️</p>
+<div class="media-grid" id="yaldaPhotoGrid"></div>
+<p class="small">پوشه‌ی این بخش در گیت‌هاب: <b>Yalda photo of the Pasi Kharazmi family patriarch</b></p>
 </div>
 </section>
 <section id="poems" class="page">
@@ -267,31 +279,36 @@ function shoot(){if(!running)return;if(type==='space')shots.push({x:pad.x+22,y:3
 canvas.addEventListener('pointerdown',e=>{if(type==='mole')hitMole(e);if(type==='bird'&&running)shoot();if(type==='space'&&running)shoot()});
 canvas.addEventListener('pointermove',e=>{if(!running)return;const r=canvas.getBoundingClientRect(),mx=(e.clientX-r.left)*480/r.width,my=(e.clientY-r.top)*360/r.height;if(type==='brick')pad.x=Math.max(0,Math.min(380,mx-50));if(type==='pong')pongY=Math.max(0,Math.min(275,my-42))});
 document.addEventListener('keydown',e=>{if(!running)return;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();if(e.key==='ArrowUp')move('up');if(e.key==='ArrowDown')move('down');if(e.key==='ArrowLeft')move('left');if(e.key==='ArrowRight')move('right');if(e.code==='Space')shoot()});
-// نام فایل‌های عکس و فیلم را در فهرست‌های زیر وارد کن.
- // فایل‌ها باید داخل پوشه‌های photos و videos و کنار index.html باشند.
-const photos = [
-  '۲۰۲۶۱۰۰۳_۱۲۲۶۰۵.jpg',
-  '۲۰۲۶۱۰۱۳_۱۱۳۰۳۳.jpg',
-  '۲۰۲۶۱۰۱۳_۱۲۰۰۱۹.jpg',
-  '۲۰۲۶۱۰۱۳_۱۲۴۷۳۶.jpg',
-  '۲۰۲۶۱۰۱۸_۰۸۳۱۲۹.jpg',
-  '۲۰۲۶۱۱۰۷_۱۱۰۵۲۷.jpg',
-  '۲۰۲۶۱۱۱۰_۱۷۴۳۴۸.jpg',
-  '۲۰۲۶۱۱۱۰_۱۷۴۶۳۸.jpg',
-  '۲۰۲۶۱۱۱۵_۱۰۵۴۲۲.jpg',
+// فایل‌ها در پوشه‌های جداگانه‌ی هر بخش قرار می‌گیرند.
+const classPhotos = [
+  '۲۰۲۶۱۱۱۵_۱۰۵۹۴۵.jpg',
   '۲۰۲۶۱۱۱۵_۱۰۵۹۴۴.jpg',
-photo_2026-12-21_21-01-25.jpg',
+  '۲۰۲۶۱۱۱۵_۱۰۵۴۲۲.jpg',
+  '۲۰۲۶۱۱۱۰_۱۷۴۶۳۸.jpg',
+  '۲۰۲۶۱۱۱۰_۱۷۴۳۴۸.jpg',
+  '۲۰۲۶۱۱۰۷_۱۱۰۵۳۶.jpg',
+  '۲۰۲۶۱۱۰۷_۱۱۰۵۲۷.jpg',
+  '۲۰۲۶۱۰۱۸_۰۸۳۱۲۹.jpg',
+  '۲۰۲۶۱۰۱۳_۱۲۴۷۳۶.jpg',
+  '۲۰۲۶۱۰۱۳_۱۲۰۰۱۹.jpg',
+  '۲۰۲۶۱۰۱۳_۱۱۳۰۳۳.jpg',
+  '۲۰۲۶۱۰۰۳_۱۲۲۶۰۵.jpg'
 ];
-const videos = [
-  'doc_2026-12-20_15-06-17.mp4',
-  'doc_2026-12-20_15-06-25.mp4',
-  'video_2026-12-20_15-05-49.mp4',
-  'video_2026-12-20_15-06-05.mp4',
-  'video_2026-12-20_15-06-11.mp4',
+const classVideos = [
+  'video_2026-12-21_21-16-53.mp4',
+  'video_2026-12-21_21-17-01.mp4',
+  'video_2026-12-21_21-17-07.mp4',
+  'video_2026-12-21_21-17-12.mp4'
+];
+const yaldaVideos = [
+  'video_2026-12-21_12-54-58.mp4',
   'video_2026-12-21_12-55-08.mp4',
   'video_2026-12-21_12-55-17.mp4',
-  'video_2026-12-21_12-54-46.mp4',
-  'video_2026-12-21_12-54-58.mp4'
+  'video_2026-12-21_12-54-46.mp4'
+];
+const yaldaPhotos = [
+  'photo_2026-12-21_21-01-19.jpg',
+  'photo_2026-12-21_21-01-25.jpg'
 ];
 
 const quizQuestions=[
@@ -309,41 +326,63 @@ function answerQuiz(choice,button){if(quizLocked)return;quizLocked=true;const q=
 function nextQuiz(){quizIndex++;quizLocked=false;showQuizQuestion()}
 function revealRiddle(button){const card=button.closest('.riddle-card');card.classList.toggle('revealed');button.textContent=card.classList.contains('revealed')?'پنهان‌کردن پاسخ':'دیدن پاسخ'}
 
-function renderPhotos(){
-  const grid=$('photoGrid');
+let currentPhotoIndex=0;
+let currentPhotoFiles=[];
+let currentPhotoFolder='';
+function renderImageGallery(gridId,files,folder,emptyText){
+  const grid=$(gridId);
   grid.innerHTML='';
-  if(!photos.length){
-    grid.innerHTML='<div class="empty-media">هنوز عکسی اضافه نشده است. 🍉<br>عکس‌ها را داخل پوشه photos بگذار و نامشان را در فهرست photos کد ثبت کن.</div>';
+  if(!files.length){
+    grid.innerHTML='<div class="empty-media">'+emptyText+'</div>';
     return;
   }
-  photos.forEach((file,index)=>{
+  files.forEach((file,index)=>{
     const card=document.createElement('div');
     card.className='media-card';
     const img=document.createElement('img');
-    img.src='photos/'+file;
+    img.src=encodeURI(folder+'/'+file);
     img.alt='عکس شماره '+(index+1);
     img.loading='lazy';
-    img.addEventListener('click',()=>openPhoto(index));
+    img.addEventListener('click',()=>openPhoto(index,files,folder));
     card.append(img);
     grid.appendChild(card);
   });
 }
-
-let currentPhotoIndex=0;
-function openPhoto(index){
+function renderVideoGallery(gridId,files,folder,emptyText){
+  const grid=$(gridId);
+  grid.innerHTML='';
+  if(!files.length){
+    grid.innerHTML='<div class="empty-media">'+emptyText+'</div>';
+    return;
+  }
+  files.forEach(file=>{
+    const card=document.createElement('div');
+    card.className='media-card';
+    const video=document.createElement('video');
+    video.src=encodeURI(folder+'/'+file);
+    video.controls=true;
+    video.playsInline=true;
+    video.preload='metadata';
+    card.append(video);
+    grid.appendChild(card);
+  });
+}
+function openPhoto(index,files,folder){
   currentPhotoIndex=index;
+  currentPhotoFiles=files;
+  currentPhotoFolder=folder;
   const viewer=$('photoViewer');
-  $('photoViewerImage').src='photos/'+photos[currentPhotoIndex];
-  $('photoViewerCount').textContent=(currentPhotoIndex+1)+' از '+photos.length;
+  $('photoViewerImage').src=encodeURI(currentPhotoFolder+'/'+currentPhotoFiles[currentPhotoIndex]);
+  $('photoViewerCount').textContent=(currentPhotoIndex+1)+' از '+currentPhotoFiles.length;
   viewer.classList.add('visible');
   viewer.setAttribute('aria-hidden','false');
   document.body.style.overflow='hidden';
 }
 function changePhoto(step){
-  if(!photos.length)return;
-  currentPhotoIndex=(currentPhotoIndex+step+photos.length)%photos.length;
-  $('photoViewerImage').src='photos/'+photos[currentPhotoIndex];
-  $('photoViewerCount').textContent=(currentPhotoIndex+1)+' از '+photos.length;
+  if(!currentPhotoFiles.length)return;
+  currentPhotoIndex=(currentPhotoIndex+step+currentPhotoFiles.length)%currentPhotoFiles.length;
+  $('photoViewerImage').src=encodeURI(currentPhotoFolder+'/'+currentPhotoFiles[currentPhotoIndex]);
+  $('photoViewerCount').textContent=(currentPhotoIndex+1)+' از '+currentPhotoFiles.length;
 }
 function closePhoto(){
   const viewer=$('photoViewer');
@@ -362,27 +401,6 @@ let photoTouchStartX=0;
 $('photoViewer')?.addEventListener('touchstart',e=>{photoTouchStartX=e.changedTouches[0].screenX},{passive:true});
 $('photoViewer')?.addEventListener('touchend',e=>{const delta=e.changedTouches[0].screenX-photoTouchStartX;if(Math.abs(delta)>45)changePhoto(delta>0?1:-1)},{passive:true});
 
-function renderVideos(){
-  const grid=$('videoGrid');
-  grid.innerHTML='';
-  if(!videos.length){
-    grid.innerHTML='<div class="empty-media">هنوز فیلمی اضافه نشده است. 🎬<br>فیلم‌ها را داخل پوشه videos بگذار و نامشان را در فهرست videos کد ثبت کن.</div>';
-    return;
-  }
-  videos.forEach((file,index)=>{
-    const card=document.createElement('div');
-    card.className='media-card';
-    const video=document.createElement('video');
-    video.src='videos/'+file;
-    video.controls=true;
-    video.playsInline=true;
-    video.preload='metadata';
-    card.append(video);
-    grid.appendChild(card);
-  });
-}
-
-
 // انتخاب و ذخیره‌ی تم سایت
 function setTheme(theme){
   const allowed=['default','green','purple','orange','blue'];
@@ -400,8 +418,10 @@ function loadTheme(){
     if(saved) setTheme(saved);
   }catch(e){}
 }
-renderPhotos();
-renderVideos();
+renderImageGallery('classPhotoGrid',classPhotos,'Photos and videos from our class','هنوز عکسی اضافه نشده است. 🍉');
+renderVideoGallery('classVideoGrid',classVideos,'Photos and videos from our class','هنوز فیلمی اضافه نشده است. 🎬');
+renderVideoGallery('yaldaVideoGrid',yaldaVideos,'Yalda-Themed Films','هنوز فیلمی اضافه نشده است. 🎬');
+renderImageGallery('yaldaPhotoGrid',yaldaPhotos,'Yalda photo of the Pasi Kharazmi family patriarch','هنوز عکسی اضافه نشده است. 🍉');
 </script>
 </body>
 </html>
